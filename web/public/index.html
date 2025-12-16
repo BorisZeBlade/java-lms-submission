@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LMS Submissions CRUD</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<h1>LMS – Submission CRUD</h1>
+
+<div class="card">
+    <h2>Create / Update Submission</h2>
+
+    <input type="hidden" id="id">
+
+    <label>Student Name</label>
+    <input type="text" id="studentName">
+
+    <label>Assignment Title</label>
+    <input type="text" id="assignmentTitle">
+
+    <label>File URL</label>
+    <input type="text" id="fileUrl">
+
+    <label>Grade</label>
+    <input type="number" id="grade">
+
+    <button id="createBtn">Create</button>
+    <button id="updateBtn">Update</button>
+</div>
+
+<div class="card">
+    <h2>Submissions</h2>
+
+    <button id="refreshBtn">Refresh</button>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Student</th>
+            <th>Assignment</th>
+            <th>File</th>
+            <th>Grade</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
